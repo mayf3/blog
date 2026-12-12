@@ -25,6 +25,9 @@ jobs:
       - name: Build with Hugo
         run: hugo --minify
 
+      - name: Verify demo pages and media
+        run: python3 -IB tools/check_demos.py --output public
+
       - name: Deploy to mayf3.github.io
         uses: peaceiris/actions-gh-pages@v3
         with:
