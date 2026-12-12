@@ -17,6 +17,7 @@ python3 -IB tools/test_demos.py
 ```
 
 部署前用全新检出、已初始化的两个[子模块](.gitmodules)和 Hugo Extended 0.111.3 复现[发布构建](.github/workflows/hugo.yml)。
+[Netlify 预览](netlify.toml)使用相同的 Hugo 版本与检查命令，仅发布 `public/`。升级时请同步更新两处配置。
 
 ```sh
 hugo --minify

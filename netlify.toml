@@ -1,0 +1,6 @@
+[build]
+  command = "hugo --minify && python3 -IB tools/check_demos.py --output public"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.111.3"
